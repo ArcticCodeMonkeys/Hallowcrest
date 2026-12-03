@@ -195,7 +195,7 @@ A servers outfit, 1000gp worth of chips, [[Sugarettes]] and a flask of [[Express
 
 Currently empty, documents detail a deal between the Magistrate and a figure known as [[The Maestro]] in which [[The Royale Flush]] sent a great deal of funds to [[The Magistrate]] in return for relaxed policing and gambling laws. Its clear through the wording of the document that the [[Sovereign Concord]] must be kept unaware of this deal, a sentiment shared by both parties.
 ## C21: The Maestro's Office
-
+	
 This is very fucked if they end up here, switch to a new map.
 ## C22: File Storage
 
