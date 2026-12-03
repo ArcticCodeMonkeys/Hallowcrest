@@ -15,9 +15,8 @@ An outcast criminal group filled with odd people. They look to make a name for t
 - [[Chedda]] - Bartender at [[The Other Bar]], Spy
 - [[Cassandro Blanc]] - Mercenary
 - [[Enya]] - Oracle and Witch
-%%CENSOR%%
 - [[Chang Ling]] - Spy
-%%CENSOR%%
+
 
 %%CENSOR%%
 #### Hierarchal Structure

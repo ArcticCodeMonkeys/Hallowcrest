@@ -35,7 +35,7 @@ Renown is a system which determines how well liked you are by different factions
 | [[Ne're Darke]]                             | -2           | Neutral        |
 | [[Society of Higher Minds]]                 | 7            | Allied         |
 | [[Ember's Creed]]                           | 3            | Liked          |
-| [[The Menagerie]]                           | 3            | Liked          |
+| [[The Menagerie]]                           | 7            | Allied         |
 | [[The Keepers of Oak]]                      | 3            | Liked          |
 | [[The Royale Flush]]                        | 3            | Liked          |
 | [[Factions/Aurora College\|Aurora College]] | -1           | Neutral        |
