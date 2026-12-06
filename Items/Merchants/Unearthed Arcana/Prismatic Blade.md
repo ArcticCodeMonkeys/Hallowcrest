@@ -1,3 +1,6 @@
+---
+publish: true
+---
 Rare (Shortsword), Requires Attunement (5000gp)
 ![[Prismatic Blade.jpg]]
 

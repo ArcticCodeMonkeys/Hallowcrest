@@ -1,3 +1,6 @@
+---
+publish: true
+---
 Rare, Wonderous Item (Requires Minor Attunement) (2000 gp)
 ![[Rope Cobra.jpg]]
 

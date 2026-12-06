@@ -1,3 +1,6 @@
+---
+publish: true
+---
 Rare, Amulet (Requires Minor Attunement) (2000)
 ![[Amulet of Rising Tides.jpg]]
 

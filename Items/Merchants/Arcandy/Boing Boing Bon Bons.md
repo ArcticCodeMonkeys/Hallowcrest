@@ -1,3 +1,6 @@
+---
+publish: true
+---
 Uncommon, Consumable (100gp)
 ![[Boing Boing Bon Bon.jpg]]
 

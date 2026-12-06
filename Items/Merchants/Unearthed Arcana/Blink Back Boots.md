@@ -1,3 +1,6 @@
+---
+publish: true
+---
 Rare Boots (Requires Minor Attunement) (3000 gp)
 ![[Blink Back Boots.jpg]]
 

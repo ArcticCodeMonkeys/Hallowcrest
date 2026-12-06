@@ -1,3 +1,6 @@
+---
+publish: true
+---
 Rare (Longsword or Shortsword), (Requires Attunement) (3500gp)
 ![[Tuning Sword.jpg]]
 This sword has a +1 bonus to attack rolls and damage rolls made with it. Attacks with this weapon against deafened creatures deal an additional 1d6 thunder damage.
