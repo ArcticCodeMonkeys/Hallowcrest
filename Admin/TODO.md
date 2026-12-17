@@ -5,11 +5,9 @@ VERY IMPORTANT
 
 
 NICE TO HAVE:
-- More Famous Criminals
-- More Ne're Darke, Sovereign Concord, Keepers of Oak, and Ember's named members (maybe 1 or 2 more for Aurora College (ie a student?))
+
 - Ne're Darke Crypt Hideout
 - Noble Families, tie to factions 
-- Connect more side characters in different ways.
 - Guilds
 - Jeweler
 - Theatre
