@@ -6,7 +6,7 @@ A large prison located underneath [[Smokepowder Keep]], build to contain dangero
 
 ### Notable Prisoners:
 
-- [[Death's Whistle]]
+- [[People/Criminals/Death's Whistle]]
 - [[Savannah Domino]]
 
 
