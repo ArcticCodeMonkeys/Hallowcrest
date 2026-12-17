@@ -3,4 +3,20 @@ We've acquired [[People/Precursors/The Sage Mind|The Sage Mind]] thanks to good 
 
 ---
 
-I have spent a few weeks with [[People/Precursors/The Sage Mind|The Sage Mind]] and have learned its power. Far greater than what we originally anticipated, it seems to have the power to predict the future with frightening accuracy. I was able to detect an odd magical signature within in, foreign to me and all literature I can find on the sub
+I have spent a few weeks with [[People/Precursors/The Sage Mind|The Sage Mind]] and have learned its power. Far greater than what we originally anticipated, it seems to have the power to predict the future with frightening accuracy. I was able to detect an odd magical signature within in, foreign to me and all literature I can find on the subject. Its not clear weither this artifact is ancient or otherwordly, but nonetheless it contains immense power. This is the critical piece missing from my expansion plan. There seems to be some sort of presence within it, a voice which answers back to my questions. I can't quite yet understand its meaning, but I have begun work on deciphering its speech.
+
+----
+
+My translation has completed. [[The Sage Mind]] spoke to me. It says it is an ancient being, a race of creatures who ruled the planes long before us. The fabled precursors historians say are the origins of the many ruins, dungeons, and artifacts across the plane. [[People/Precursors/The Sage Mind|The Sage Mind]] seems to be trapped within the orb, perhaps an act of preservation, but regardless it seems somewhat unaware of its predicament, acting in almost a dreamlike state where it is extremely agreeable and easy to manipulate. I intent to push this creature to see how far its skills in predicting the future can go. I've heard some word of an attempt on [[People/Precursors/The Sage Mind|The Sage Mind]] from [[The Menagerie]]. Let's see what it can predict.
+
+---- 
+
+[[The Sage Mind]] has indicated a spy within our midst is the critical striking point of [[The Menagerie]]. They hope to use the new teller to open the vault while the rest create a distraction. I'll up the security accordingly. It gave quite specific details, including specific entry and exit points as well as the clothing they will dress in and who specifically will arrive. 
+
+----
+
+The defense went perfectly again. I'm starting to enjoy this [[People/Precursors/The Sage Mind|The Sage Mind]]. I believe it is finally time to put my expansion plan into action. But I will need to spend some time recovering. It seems using [[People/Precursors/The Sage Mind|The Sage Mind]] exhausts some of my mental capabilities too. My head has been aching all afternoon. I asked it and it suggested that the mental load of envisioning the future is taxing and requires some rest which should dissipate in a few days.
+
+----
+
+[[Quinn Hammer]] called in for work again; stuck with these bumbling buffoons. 
