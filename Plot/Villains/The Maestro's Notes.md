@@ -1,0 +1,6 @@
+
+We've acquired [[People/Precursors/The Sage Mind|The Sage Mind]] thanks to good work by [[Quinn Hammer]]. It seems our friends in [[The Magistrate]] were correct. The threat of the the spy in the midst of the [[Sovereign Concord]] has caused [[Aurora Stellaris]] to contract some supposed nobodies from [[The Capital]] to bring it along on a shipping boat. I suppose there is some merit to this idea, its quite unsuspecting and they chose an ordinary charter boat. Unfortunately for them my friends in [[The Capital]] came in handy, somebody gave a tip to [[Ne're Darke]]. The backup plan worked perfectly. I'll admit I had thought it more likely the pirates would either escape with the orb or sink both ships in the process, but it was quite easy for [[Quinn Hammer]] to snatch it from the weakened crew. Now, let us unleash its full power. I shall require some time alone with it to understand its make.
+
+---
+
+I have spent a few weeks with [[People/Precursors/The Sage Mind|The Sage Mind]] and have learned its power. Far greater than what we originally anticipated, it seems to have the power to predict the future with frightening accuracy. I was able to detect an odd magical signature within in, foreign to me and all literature I can find on the sub
