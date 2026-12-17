@@ -19,4 +19,10 @@ The defense went perfectly again. I'm starting to enjoy this [[People/Precursors
 
 ----
 
-[[Quinn Hammer]] called in for work again; stuck with these bumbling buffoons. 
+[[Quinn Hammer]] called in for work again; stuck with these bumbling buffoons. I found [[Savannah Domino]] in the casino, she attempted to seduce me, though its unclear why. I'd ask [[People/Precursors/The Sage Mind|The Sage Mind]] but i have not yet recovered. In a few days I'll figure it out. I demonstrated why she should not do so; hopefully she received the message. On the positive side, I met a fine woman named [[Mel]] who was looking out for my safety. I've heard from [[Quinn Hammer]] that she helped on a few quests so I've offered her a job here, not sure where exactly she'll fit in yet. [[Quinn Hammer]] also mentioned some friends, I'll have to have a meeting with him once he's back tomorrow.
+
+----
+
+Well, what an interesting turn of events. [[Mel]] and her friends are the very same crew who brought [[People/Precursors/The Sage Mind|The Sage Mind]] to me according to Quinn. Perhaps I should thank her when we meet today. Regardless, I believe she will be an excellent asset in infiltrating either [[Ne're Darke]] or [[The Menagerie]]. I'm still lacking spies in both those organizations. I'll see if she and her crew would like to join us. I'll offer a good package for them. I wonder if they have any connection with [[Aurora Stellaris]]. [[Quinn Hammer]] said they weren't on good terms but I wonder how true that statement is. My headache is clearing up, so perhaps I'll use [[People/Precursors/The Sage Mind|The Sage Mind]] today in our interview. There is clearly more potential in this artifact and I believe [[Aurora Stellaris]] knows how to unlock it.
+
+
