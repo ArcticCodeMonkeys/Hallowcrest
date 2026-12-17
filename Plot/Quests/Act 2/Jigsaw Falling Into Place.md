@@ -12,4 +12,4 @@ His current plan is to deal with [[The Menagerie]] and place blame on [[Ne're Da
 
 He's asked [[Mel]] to join, which he plans on using to infiltrate [[The Menagerie]] in part of his first plan.
 
-He also needs to get information out of [[Aurora Stellaris]], for which he has a couple plans, but those c
+He also needs to get information out of [[Aurora Stellaris]], for which he has a couple plans, but those come after he gets a firmer hold over the city. He believes she knows how to unlock [[People/Precursors/The Sage Mind|The Sage Mind]]'s full potential, which he can sense is locked within.

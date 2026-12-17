@@ -16,7 +16,6 @@ Current Date: Selunum 14
 - Heist for [[Items/Artifacts/The Sage Mind|The Sage Mind]] - 2 weeks
 
 [[The Royale Flush]]
-- Attempting to use [[People/Precursors/The Sage Mind|The Sage Mind]] - 2 days
 
 [[Tropic Tent]]:
 - Magnificent Menagerie Parade - Lathand 29 / 57 days
