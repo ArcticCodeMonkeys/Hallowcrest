@@ -1,5 +1,5 @@
 
-A treasure map obtained by [[Sir Finley Steinhart]] and given out during [[Tournament of Champions]] leads to a dungeon previously inhabited by [[Precursors]]
+A treasure map obtained by [[Sir Finley Steinhart]] and given out during [[The Winner Takes It All]] leads to a dungeon previously inhabited by [[Precursors]]
 
 - This dungeon will explain the lore of [[The Sage Mind]]
 - Has some powerful magic items
